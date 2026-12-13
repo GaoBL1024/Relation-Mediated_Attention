@@ -1,13 +1,14 @@
 <h1 align="center">Relation-Mediated Attention<br>for Cross-Modal Information Transfer</h1>
 
 <p align="center">
-  Baolong Gao<sup>1</sup>, Yuhan Dong<sup>1</sup>, Fuchun Sun<sup>2</sup>, Yikai Wang<sup>3</sup>
+  Baolong Gao<sup>1</sup>, Yuhan Dong<sup>1</sup>, Fuchun Sun<sup>2</sup>, Yikai Wang<sup>3,*</sup>
 </p>
 
 <p align="center">
   <sup>1</sup> Shenzhen International Graduate School, Tsinghua University<br>
   <sup>2</sup> Department of Computer Science and Technology, Tsinghua University<br>
-  <sup>3</sup> Beijing Normal University
+  <sup>3</sup> Beijing Normal University<br>
+  <sup>*</sup> Corresponding author (<a href="mailto:yikaiw@bnu.edu.cn">yikaiw@bnu.edu.cn</a>)
 </p>
 
 <p align="center">
