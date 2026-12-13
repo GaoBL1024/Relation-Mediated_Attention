@@ -1,6 +1,12 @@
 # Relation-Mediated Attention for Cross-Modal Information Transfer
 
-This repository contains five research implementations of Relation-Mediated Attention (RMA) and Δ-RoPE. See the [paper and supplementary material](https://arxiv.org/abs/2612.04108) for the method and experimental protocols.
+[Paper on arXiv (2612.04108)](https://arxiv.org/abs/2612.04108)
+
+This repository contains five research implementations of Relation-Mediated Attention (RMA) and Δ-RoPE.
+
+![RMA overview showing cross-modal interaction, performance across models, and the five applications](assets/rma-figure-1.png)
+
+*Figure 1. Relation-mediated information transfer across multimodal models.*
 
 | Implementation | Task and benchmark |
 | --- | --- |
