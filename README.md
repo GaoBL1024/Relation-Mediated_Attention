@@ -1,11 +1,21 @@
-# Relation-Mediated Attention<br>for Cross-Modal Information Transfer
+<h1 align="center">Relation-Mediated Attention<br>for Cross-Modal Information Transfer</h1>
 
-<p>
-  <a href="https://arxiv.org/abs/2612.04108"><img src="assets/arxiv-mark.svg" width="18" height="18" align="middle" alt="">&nbsp;arxiv</a>
+<p align="center">
+  Baolong Gao<sup>1</sup>, Yuhan Dong<sup>1</sup>, Fuchun Sun<sup>2</sup>, Yikai Wang<sup>3</sup>
+</p>
+
+<p align="center">
+  <sup>1</sup> Shenzhen International Graduate School, Tsinghua University<br>
+  <sup>2</sup> Department of Computer Science and Technology, Tsinghua University<br>
+  <sup>3</sup> Beijing Normal University
+</p>
+
+<p align="center">
+  <a href="https://gaobl1024.github.io/RMA">project page</a>
   &nbsp;·&nbsp;
-  <a href="https://huggingface.co/Gaobl/RMA-weights/tree/main"><img src="assets/hugging-face-mark.svg" width="18" height="18" align="middle" alt="">&nbsp;model</a>
+  <a href="https://arxiv.org/abs/2612.04108">arxiv</a>
   &nbsp;·&nbsp;
-  <a href="https://gaobl1024.github.io/RMA"><img src="assets/rma.svg" width="18" height="18" align="middle" alt="">&nbsp;website</a>
+  <a href="https://huggingface.co/Gaobl/RMA-weights/tree/main">model</a>
 </p>
 
 This repository contains five research implementations of Relation-Mediated Attention (RMA) and Δ-RoPE.
