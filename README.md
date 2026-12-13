@@ -1,6 +1,12 @@
-# Relation-Mediated Attention for Cross-Modal Information Transfer
+# Relation-Mediated Attention<br>for Cross-Modal Information Transfer
 
-[Paper on arXiv (2612.04108)](https://arxiv.org/abs/2612.04108) · [Model weights on Hugging Face](https://huggingface.co/Gaobl/RMA-weights/tree/main)
+<p>
+  <a href="https://arxiv.org/abs/2612.04108"><img src="assets/arxiv-mark.svg" width="18" height="18" align="middle" alt="">&nbsp;arxiv</a>
+  &nbsp;·&nbsp;
+  <a href="https://huggingface.co/Gaobl/RMA-weights/tree/main"><img src="assets/hugging-face-mark.svg" width="18" height="18" align="middle" alt="">&nbsp;model</a>
+  &nbsp;·&nbsp;
+  <a href="https://gaobl1024.github.io/RMA"><img src="assets/rma.svg" width="18" height="18" align="middle" alt="">&nbsp;website</a>
+</p>
 
 This repository contains five research implementations of Relation-Mediated Attention (RMA) and Δ-RoPE.
 
