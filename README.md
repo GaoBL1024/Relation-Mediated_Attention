@@ -1,0 +1,30 @@
+# Relation-Mediated Attention for Cross-Modal Information Transfer
+
+This repository contains five research implementations of Relation-Mediated Attention (RMA) and Δ-RoPE. See the [paper and supplementary material](https://arxiv.org/abs/2612.04108) for the method and experimental protocols.
+
+| Implementation | Task and benchmark |
+| --- | --- |
+| [FastWAM](code/FastWAM/README.md) | Vision-to-action prediction on LIBERO |
+| [FlowWAM](code/FlowWAM/README.md) | RGB relations for optical-flow and action prediction on RoboTwin 2.0 |
+| [ME-Dex](code/ME-Dex/README.md) | Vision, touch, and action on RoboTwin 2.0 |
+| [MMAudio](code/MMAudio/README.md) | Video-to-audio generation on VGGSound |
+| [Pose2Motion](code/Pose2Motion/README.md) | Linear velocity estimation from nuScenes pose records |
+
+Each implementation's README describes its dependencies, experiment configurations, and entry points. Supply the required datasets, model weights, and simulator environments locally as specified by each implementation.
+
+## Third-party licenses
+
+Upstream terms and attribution notices are included for [FastWAM](code/FastWAM/third_party_licenses/), [FlowWAM](code/FlowWAM/third_party_licenses/), [ME-Dex](code/ME-Dex/third_party_licenses/), and [MMAudio](code/MMAudio/third_party_licenses/). MMAudio's EDM2-derived [autoencoder utilities](code/MMAudio/mmaudio/ext/autoencoder/edm2_utils.py) are distributed under [CC BY-NC-SA 4.0](code/MMAudio/third_party_licenses/EDM2.txt) and come from [the upstream MMAudio implementation](https://github.com/hkchengrex/MMAudio/blob/main/mmaudio/ext/autoencoder/edm2_utils.py), which adapts [NVIDIA's EDM2](https://github.com/NVlabs/edm2).
+
+## Citation
+
+```bibtex
+@article{gao2026relationmediated,
+  title   = {Relation-Mediated Attention for Cross-Modal Information Transfer},
+  author  = {Gao, Baolong and Dong, Yuhan and Sun, Fuchun and Wang, Yikai},
+  journal = {arXiv preprint arXiv:2612.04108},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.04108},
+  url     = {https://arxiv.org/abs/2612.04108}
+}
+```

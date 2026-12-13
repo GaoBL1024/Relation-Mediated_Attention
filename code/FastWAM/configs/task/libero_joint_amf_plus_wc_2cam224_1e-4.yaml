@@ -1,0 +1,12 @@
+# @package _global_
+
+defaults:
+  - libero_joint_2cam224_1e-4
+  - override /model: fastwam_joint_amf_plus_wc
+  - _self_
+
+model:
+  amf_plus:
+    mode: joint
+    source_mode: late_self
+    direction: forward

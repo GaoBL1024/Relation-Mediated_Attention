@@ -1,0 +1,72 @@
+{
+  "experiment": {
+    "suite_id": "pose2motion",
+    "run_id": "ca_ct_s20260817",
+    "round": "local5-mechanism-r1",
+    "factors": {
+      "task": "zero_to_first",
+      "operator_mode": "point_time",
+      "timestamp_mode": "actual",
+      "causal": true,
+      "query_mode": "learned_probe_query",
+      "condition": "ca_ct",
+      "pair_bank": "none_native_state_attention",
+      "pair_edge_capacity": 0,
+      "pair_compute_fraction": 0.0,
+      "seed": 20260817
+    }
+  },
+  "data": {
+    "version": "raw-async-v1",
+    "expected_manifest_sha256": "009f36c375c9407913535e9deaa79f64b85eaf47c799897aafe63c0edc508a5a",
+    "pose_rate_hz": 50,
+    "imu_rate_hz": 100,
+    "actual_timestamps": true
+  },
+  "model": {
+    "d_model": 128,
+    "num_heads": 4,
+    "window_length": 64,
+    "horizon_seconds": 1.3,
+    "time_unit_seconds": 0.02,
+    "rope_base": 10000.0,
+    "rope_phase_precision": "fp32",
+    "rotate_qk_only": true,
+    "stage1_pair_definition": "unreduced_alpha_times_v",
+    "stage2_geometry": "mode_selected_none_center_or_endpoint",
+    "pair_min_span_seconds": 0.0,
+    "pair_max_span_seconds": null,
+    "pair_lags": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pair_selection_execution": "sparse_gather",
+    "pair_projection_execution": "selected_edges_only",
+    "stage1_score_execution": "dense_standard_qkv"
+  },
+  "train": {
+    "seed": 20260817,
+    "batch_size": 128,
+    "total_steps": 6000,
+    "learning_rate": 0.0003,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.01,
+    "precision": "bf16",
+    "warmup_steps": 400,
+    "max_grad_norm": 1.0,
+    "validation_interval": 250,
+    "checkpoint_interval": 500,
+    "log_interval": 50,
+    "num_workers": 4
+  },
+  "evaluation": {
+    "batch_size": 32
+  }
+}

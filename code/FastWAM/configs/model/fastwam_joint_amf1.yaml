@@ -1,0 +1,10 @@
+defaults:
+  - fastwam_joint
+  - _self_
+
+# The official baseline model config is inherited without overriding model,
+# optimizer, scheduler, precision, or data-pipeline fields.
+_target_: fastwam.runtime.create_fastwam_joint_amf1
+
+amf1:
+  mode: joint

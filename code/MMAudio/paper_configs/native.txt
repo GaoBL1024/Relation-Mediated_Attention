@@ -1,0 +1,13 @@
+exp_id=native
+model=small_16k
+seed=14159265
+num_iterations=300000
+batch_size=512
+vgg_only=true
+delta.enabled=false
+delta.mode=forward_spatial_v1
+delta.blocks=[1,3]
+delta.lags=[1,2,4]
+delta.reference_seconds=0.032
+delta.seed=15159265
+delta.carrier_direction=forward

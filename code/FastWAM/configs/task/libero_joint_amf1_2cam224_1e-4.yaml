@@ -1,0 +1,10 @@
+# @package _global_
+
+defaults:
+  - libero_joint_2cam224_1e-4
+  - override /model: fastwam_joint_amf1
+  - _self_
+
+model:
+  amf1:
+    mode: joint

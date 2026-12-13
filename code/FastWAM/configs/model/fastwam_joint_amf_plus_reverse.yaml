@@ -1,0 +1,12 @@
+defaults:
+  - fastwam_joint
+  - _self_
+
+# Table 4 W^leftarrow: Q_early retrieves K/V_late and the relation key uses
+# (-span, early-anchor, query-endpoint spatial coordinates).
+_target_: fastwam.runtime.create_fastwam_joint_amf_plus
+
+amf_plus:
+  mode: joint
+  source_mode: early
+  direction: reverse

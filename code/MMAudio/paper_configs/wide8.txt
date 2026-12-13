@@ -1,0 +1,13 @@
+exp_id=wide8
+model=small_16k
+seed=14159265
+num_iterations=300000
+batch_size=512
+vgg_only=true
+delta.enabled=true
+delta.mode=headpair_v1
+delta.blocks=[0,1,2,3]
+delta.lags=[1,2,4,8,16,24,32,48]
+delta.reference_seconds=0.032
+delta.seed=15159265
+delta.carrier_direction=forward
